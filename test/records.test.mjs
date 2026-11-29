@@ -33,6 +33,9 @@ test('输入资料通过真实 HTTP 入口按原记录传输', async t => {
     const list = await fetch(base + '/records');
     assert.equal(list.status, 200);
     assert.deepEqual(await list.json(), [...streams.keys()]);
+    const entry = await fetch(base + '/');
+    assert.equal(entry.status, 200);
+    assert.deepEqual(await entry.json(), [...streams.keys()]);
     for (const [name, source] of streams) {
         const reply = await fetch(base + '/records/' + name);
         assert.equal(reply.status, 200);

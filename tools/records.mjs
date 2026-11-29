@@ -20,7 +20,7 @@ export async function openRecords() {
             response.writeHead(405, { Allow: 'GET' }).end();
             return;
         }
-        if (url.pathname === '/records') {
+        if (url.pathname === '/' || url.pathname === '/records') {
             response.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' })
                 .end(JSON.stringify([...streams.keys()]));
             return;
