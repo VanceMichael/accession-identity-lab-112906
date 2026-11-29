@@ -1,0 +1,18 @@
+[
+  {
+    "id": "evidence-a",
+    "left": "card-12",
+    "right": "card-24",
+    "observer": "储藏室甲",
+    "kind": "matching-mark",
+    "at": "11:10"
+  },
+  {
+    "id": "evidence-b",
+    "left": "card-31",
+    "right": "card-32",
+    "observer": "储藏室乙",
+    "kind": "distinct-physical-item",
+    "at": "11:13"
+  }
+]

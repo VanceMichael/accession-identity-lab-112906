@@ -1,0 +1,36 @@
+[
+  {
+    "id": "loan-deliver",
+    "receipt": "recv-1",
+    "at": "10:00",
+    "kind": "issued",
+    "reference": "L-127",
+    "labels": [
+      "card-12",
+      "card-31"
+    ],
+    "purpose": "exhibition"
+  },
+  {
+    "id": "return-piece",
+    "receipt": "recv-1",
+    "at": "11:00",
+    "kind": "returned",
+    "reference": "L-127",
+    "labels": [
+      "card-31"
+    ],
+    "purpose": "exhibition"
+  },
+  {
+    "id": "loan-ask",
+    "receipt": "recv-2",
+    "at": "11:01",
+    "kind": "requested",
+    "reference": "L-139",
+    "labels": [
+      "card-24"
+    ],
+    "purpose": "exhibition"
+  }
+]

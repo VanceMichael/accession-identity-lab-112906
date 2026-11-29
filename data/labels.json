@@ -1,0 +1,43 @@
+[
+  {
+    "id": "card-12",
+    "issuer": "原厂",
+    "series": "J7",
+    "tag": "007",
+    "part": "机箱",
+    "marks": [
+      "铭牌A",
+      "蓝漆"
+    ]
+  },
+  {
+    "id": "card-24",
+    "issuer": "捐赠点",
+    "series": 2025,
+    "tag": "007",
+    "part": "机箱",
+    "marks": [
+      "铭牌A"
+    ]
+  },
+  {
+    "id": "card-31",
+    "issuer": "原厂",
+    "series": "J7",
+    "tag": "031",
+    "part": "磁带组件",
+    "marks": [
+      "刻印W"
+    ]
+  },
+  {
+    "id": "card-32",
+    "issuer": "库房",
+    "series": "拆收",
+    "tag": "031",
+    "part": "备用磁带组件",
+    "marks": [
+      "刻印M"
+    ]
+  }
+]

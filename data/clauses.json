@@ -1,0 +1,27 @@
+[
+  {
+    "id": "terms-a",
+    "public": true,
+    "purposes": [
+      "exhibition",
+      "repair"
+    ],
+    "legalReview": false
+  },
+  {
+    "id": "terms-b",
+    "public": true,
+    "purposes": [
+      "repair"
+    ],
+    "legalReview": true
+  },
+  {
+    "id": "terms-c",
+    "public": false,
+    "purposes": [
+      "repair"
+    ],
+    "legalReview": false
+  }
+]

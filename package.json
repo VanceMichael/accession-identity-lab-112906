@@ -1,0 +1,13 @@
+{
+  "name": "local-records",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node tools/records.mjs",
+    "test": "node --test"
+  }
+}

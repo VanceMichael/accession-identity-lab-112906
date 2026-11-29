@@ -1,0 +1,33 @@
+[
+  {
+    "id": "recv-1",
+    "donation": "guest-1",
+    "holder": "box-B",
+    "labels": [
+      "card-12",
+      "card-31"
+    ],
+    "clause": "terms-a",
+    "recordedAt": "2026-11-28T09:00+08:00"
+  },
+  {
+    "id": "recv-2",
+    "donation": "guest-2",
+    "holder": "box-C",
+    "labels": [
+      "card-24"
+    ],
+    "clause": "terms-b",
+    "recordedAt": "2026-11-28T09:20+08:00"
+  },
+  {
+    "id": "recv-3",
+    "donation": "guest-3",
+    "holder": "box-B",
+    "labels": [
+      "card-32"
+    ],
+    "clause": "terms-c",
+    "recordedAt": "2026-11-28T09:21+08:00"
+  }
+]

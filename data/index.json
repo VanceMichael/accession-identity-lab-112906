@@ -1,0 +1,65 @@
+{
+  "labels": {
+    "description": "标签登记来自不同颁发方，序列按 issuer 与 series 分域",
+    "fields": {
+      "id": null,
+      "issuer": null,
+      "series": null,
+      "tag": null,
+      "part": null,
+      "marks": null
+    }
+  },
+  "receipts": {
+    "description": "实物接收单中可能包含数个按现场标签登记的对象",
+    "fields": {
+      "id": null,
+      "donation": null,
+      "holder": null,
+      "labels": null,
+      "clause": null,
+      "recordedAt": null
+    }
+  },
+  "clauses": {
+    "description": "捐赠约定的公开和借出范围，legalReview 表示有待确定是否适用",
+    "fields": {
+      "id": null,
+      "public": null,
+      "purposes": null,
+      "legalReview": null
+    }
+  },
+  "loan-slips": {
+    "description": "库房办理的接交单，物件观察仍按纸单标签记录",
+    "fields": {
+      "id": null,
+      "receipt": "receipts",
+      "at": null,
+      "kind": null,
+      "reference": null,
+      "labels": null,
+      "purpose": null
+    }
+  },
+  "citations": {
+    "description": "对外印刷目录的旧版本和所引用的标签",
+    "fields": {
+      "id": null,
+      "issued": null,
+      "labels": null,
+      "publicTitle": null
+    }
+  },
+  "label-evidence": {
+    "description": "编目观察，不等于并件已经批准",
+    "fields": {
+      "id": null,
+      "left": "labels",
+      "right": "labels",
+      "observer": null,
+      "kind": null,
+      "at": null
+    }
+  }
+}
